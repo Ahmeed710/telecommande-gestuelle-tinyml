@@ -6,7 +6,14 @@ Aucune connexion internet : toute l'IA (acquisition, traitement, inférence) s'e
 
 ## 🎬 Démo
 
-▶️ [Voir la vidéo de démonstration](demo.mp4)
+
+
+
+https://github.com/user-attachments/assets/0ccc0b12-8cd0-4761-8fe8-37ed026d4c6e
+
+
+
+
 ---
 
 ## ✨ Fonctionnalités
